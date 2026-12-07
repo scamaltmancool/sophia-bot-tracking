@@ -1,0 +1,2 @@
+discord-self==2.1.0.post1
+aiohttp>=3.9,<4
